@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="BeneficiaryManagement.Application/BeneficiaryManagement.Application.csproj" />
+  <Project Path="BeneficiaryManagement.Domain/BeneficiaryManagement.Domain.csproj" />
+  <Project Path="BeneficiaryManagement.Infrastructure/BeneficiaryManagement.Infrastructure.csproj" />
+  <Project Path="BeneficiaryManagement.Web/BeneficiaryManagement.Web.csproj" />
+</Solution>

@@ -1,0 +1,3 @@
+namespace BeneficiaryManagement.Application.Requests;
+
+public sealed class GetAllBeneficiariesRequest:PaginatedRequest{}

@@ -1,0 +1,55 @@
+/* 
+   BeneficiaryMS — Simplified Styles
+   Relying on Bootstrap for core UI components.
+*/
+
+:root {
+    --primary-font: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+body {
+    font-family: var(--primary-font);
+    background-color: #f8f9fa;
+    color: #212529;
+}
+
+.navbar-brand {
+    letter-spacing: -0.01em;
+}
+
+/* Helper for validation errors */
+.field-validation-error {
+    font-size: 0.825rem;
+    color: #dc3545;
+    display: block;
+    margin-top: 0.25rem;
+}
+
+.error {
+    color: #dc3545 !important;
+    font-size: 0.825rem;
+}
+
+/* Simple table tweaks */
+.table {
+    background: white;
+    border-radius: 0.5rem;
+    overflow: hidden;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+}
+
+.table th {
+    background-color: #f1f3f5;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #495057;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+    .container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+}
